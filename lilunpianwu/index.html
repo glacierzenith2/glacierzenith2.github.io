@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>理伦片午午伦夜理片电在线_理伦片午午伦夜理片电在线平台_在线观影体验</title>
+<meta name="description" content="理伦片午午伦夜理片电在线，是一个围绕理伦片午午伦夜理片电在线主题的在线观影与内容导航平台，提供栏目筛选、常见问题与使用指南。">
+<meta name="keywords" content="理伦片午午伦夜理片电在线,理伦片午午伦夜理片电在线平台,在线观影,内容导航,理伦片">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#124a5e;
+  --brand-light:#e6f2f6;
+  --accent:#f2a65a;
+  --ink:#14222b;
+  --ink-soft:#4b606e;
+  --line:#dbe6ec;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(18,74,94,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:92%;max-width:1160px;margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.05rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.hero{
+  background:linear-gradient(135deg,#124a5e 0%,#1f6f8b 55%,#2f8fa8 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;
+  border-radius:50%;background:rgba(255,255,255,.08);
+}
+.hero h1{font-size:clamp(1.5rem,3.4vw,2.4rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero p{max-width:60ch;color:#e3f0f5;margin:0 0 1.6rem;font-size:1rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:11px;padding:.65rem 1.2rem;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2a1a06;font-weight:700}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+section{padding:2.8rem 0}
+.sec-title{font-size:clamp(1.25rem,2.4vw,1.7rem);margin:0 0 .5rem;font-weight:800;color:var(--brand-dark)}
+.sec-sub{color:var(--ink-soft);margin:0 0 1.8rem;max-width:70ch}
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(18,74,94,.16)}
+.card-body{padding:1.1rem 1.15rem 1.25rem}
+.card h3{margin:.15rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card img{aspect-ratio:16/10;object-fit:cover;background:#dce8ee}
+.tag{
+  display:inline-block;font-size:.76rem;background:var(--brand-light);color:var(--brand-dark);
+  padding:.12rem .55rem;border-radius:99px;margin-right:.35rem;
+}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  flex:1 1 240px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,139,.16)}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:10px;
+  padding:.5rem .9rem;font-size:.9rem;transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:1.6rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.article-list{grid-template-columns:repeat(2,1fr)}
+.article-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.article-item img{aspect-ratio:16/9;object-fit:cover}
+.article-item .inner{padding:1.1rem}
+.article-item h3{margin:.35rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.article-item p{color:var(--ink-soft);font-size:.93rem;margin:0 0 .85rem}
+.actions{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:99px;
+  padding:.28rem .8rem;font-size:.84rem;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.act.faved{background:#fdf0e0;border-color:var(--accent);color:#8a5210;font-weight:700}
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+  font-weight:800;font-size:.95rem;margin-bottom:.6rem;
+}
+.step h3{margin:.2rem 0 .45rem;font-size:1rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q .chev{color:var(--accent);transition:transform .2s ease}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.1rem 1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.notice{
+  background:var(--brand-light);border-left:4px solid var(--brand);border-radius:10px;
+  padding:1rem 1.1rem;color:var(--brand-dark);font-size:.94rem;
+}
+footer.site{background:#0f3a49;color:#cfe2ea;padding:2.4rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#eaf4f8}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{margin:0 0 .7rem;color:#fff;font-size:1rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.4rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#9dbccb;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#12323d;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .26s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{width:100%;display:none;padding-bottom:.5rem}
+  nav.main-nav.open{display:block}
+  .nav-bar{flex-wrap:wrap}
+  nav.main-nav ul{flex-direction:column;gap:.1rem}
+  .grid-3,.grid-2,.article-list,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero h1{font-size:1.45rem}
+  section{padding:2.1rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">理伦片<span>午午伦夜理片电在线</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#columns">栏目导航</a></li>
+        <li><a href="#articles">专题解读</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#footer">联系反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="intro">
+    <div class="wrap">
+      <h1>理伦片午午伦夜理片电在线：一站式在线观影与内容导航</h1>
+      <p>「理伦片午午伦夜理片电在线」聚焦品牌化内容导航体验，将栏目分类、专题解读、使用指南与常见问题整合在同一页面中。你可以按兴趣快速筛选内容，收藏喜欢的专题，并对每一篇解读留下自己的看法，让理伦片午午伦夜理片电在线的浏览过程更清晰、更有条理。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#columns">进入栏目导航</a>
+        <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="columns">
+    <div class="wrap">
+      <h2 class="sec-title">栏目导航与内容筛选</h2>
+      <p class="sec-sub">围绕理伦片午午伦夜理片电在线的日常浏览需求，我们把内容划分为若干主题栏目。使用下方搜索框输入关键词，或点击标签按钮进行筛选，即可实时查看匹配的栏目卡片。</p>
+
+      <div class="toolbar">
+        <input class="search-box" id="searchInput" type="search" placeholder="输入栏目名称或关键词，如：专题、指南、夜间" aria-label="搜索栏目">
+        <button class="filter-btn active" data-tag="全部">全部</button>
+        <button class="filter-btn" data-tag="专题">专题</button>
+        <button class="filter-btn" data-tag="指南">指南</button>
+        <button class="filter-btn" data-tag="夜间">夜间</button>
+        <button class="filter-btn" data-tag="精选">精选</button>
+      </div>
+
+      <div class="grid grid-3" id="columnGrid">
+        <article class="card" data-tag="专题 精选">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="影院银幕与灯光，对应理伦片午午伦夜理片电在线的专题推荐栏目">
+          <div class="card-body">
+            <span class="tag">专题</span><span class="tag">精选</span>
+            <h3>热门专题策展</h3>
+            <p>将理伦片午午伦夜理片电在线相关的内容按主题聚合，便于按兴趣连续浏览，避免在大量条目中反复翻找。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="指南">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=640&q=70" alt="观众手持平板浏览内容，对应理伦片午午伦夜理片电在线的使用指南栏目">
+          <div class="card-body">
+            <span class="tag">指南</span>
+            <h3>新手浏览指南</h3>
+            <p>从导航结构到筛选技巧，用简明步骤说明如何高效使用理伦片午午伦夜理片电在线的各项功能。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="夜间">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="夜间灯光下的播放屏幕，对应理伦片午午伦夜理片电在线的夜间模式栏目">
+          <div class="card-body">
+            <span class="tag">夜间</span>
+            <h3>夜间观看体验</h3>
+            <p>介绍夜间浏览时的亮度、字号与对比度建议，让理伦片午午伦夜理片电在线的夜间使用更舒适。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="专题">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=640&q=70" alt="电影座位与放映厅，对应理伦片午午伦夜理片电在线的深度影评栏目">
+          <div class="card-body">
+            <span class="tag">专题</span>
+            <h3>内容深度解读</h3>
+            <p>以专题形式整理影片与栏目背景信息，帮助你在理伦片午午伦夜理片电在线中形成完整的理解链条。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="指南 精选">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="笔记本记录观影笔记，对应理伦片午午伦夜理片电在线的收藏与笔记栏目">
+          <div class="card-body">
+            <span class="tag">指南</span><span class="tag">精选</span>
+            <h3>收藏与笔记</h3>
+            <p>收藏感兴趣的条目并记录简短笔记，让理伦片午午伦夜理片电在线的个人内容管理更有延续性。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="夜间 精选">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="城市夜景与屏幕光，对应理伦片午午伦夜理片电在线的夜间精选栏目">
+          <div class="card-body">
+            <span class="tag">夜间</span><span class="tag">精选</span>
+            <h3>夜间精选清单</h3>
+            <p>为夜间浏览场景挑选的精选内容，适合在安静时段快速获取理伦片午午伦夜理片电在线的重点信息。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <h2 class="sec-title">专题解读与点评</h2>
+      <p class="sec-sub">以下专题解读围绕理伦片午午伦夜理片电在线的栏目设置与使用方式展开，你可以为喜欢的解读点赞、收藏，或展开评论区参与讨论。所有互动均在本页即时反馈。</p>
+
+      <div class="grid article-list" id="articleList">
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="观众在客厅观看屏幕，对应理伦片午午伦夜理片电在线的内容结构解析">
+          <div class="inner">
+            <span class="tag">专题</span><span class="tag">解析</span>
+            <h3>理伦片午午伦夜理片电在线的栏目结构解析</h3>
+            <p>一个清晰的栏目结构，能让浏览效率成倍提升。理伦片午午伦夜理片电在线以「概览—导航—解读—指南—答疑」为主线，把用户最常遇到的路径前置，减少来回跳转的负担。本文从信息密度、阅读节奏与移动端适配三个角度，拆解这套结构的合理之处。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="128">赞 128</button>
+              <button class="act fav-btn">收藏</button>
+              <button class="act copy-btn" data-link="#articles">复制链接</button>
+              <button class="act comment-btn">展开评论</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);color:var(--ink-soft);font-size:.9rem;">
+              <p style="margin:0 0 .4rem;">读者点评：栏目从浅入深，夜间阅读的对比度也很友好，适合长期浏览。</p>
+              <p style="margin:0 0 .4rem;">读者点评：筛选按钮很直观，输入关键词后立刻能看到匹配结果。</p>
+              <p style="margin:0;">读者点评：收藏状态有明确变化，回头再找内容时方便很多。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="夜间室内柔和灯光，对应理伦片午午伦夜理片电在线的夜间浏览建议">
+          <div class="inner">
+            <span class="tag">夜间</span><span class="tag">建议</span>
+            <h3>夜间浏览理伦片午午伦夜理片电在线的舒适性建议</h3>
+            <p>夜间光线较弱时，页面亮度与文字对比度会直接影响阅读体验。建议把屏幕亮度调整到环境光略高的水平，避免在完全黑暗中使用过高亮度；同时适当增大字号，让每行文字保持舒适的注视距离。理伦片午午伦夜理片电在线在配色上以深蓝与浅灰为主，既保证辨识度，也减少刺眼感。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="86">赞 86</button>
+              <button class="act fav-btn">收藏</button>
+              <button class="act copy-btn" data-link="#articles">复制链接</button>
+              <button class="act comment-btn">展开评论</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);color:var(--ink-soft);font-size:.9rem;">
+              <p style="margin:0 0 .4rem;">读者点评：按建议调整后，夜里看一小时也不觉得累。</p>
+              <p style="margin:0;">读者点评：希望以后能加入更多夜间栏目推荐。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=800&q=70" alt="桌面上的笔记本与手机，对应理伦片午午伦夜理片电在线的收藏功能说明">
+          <div class="inner">
+            <span class="tag">指南</span><span class="tag">功能</span>
+            <h3>用好收藏、点赞与评论：理伦片午午伦夜理片电在线的互动设计</h3>
+            <p>互动不是装饰，而是帮你记住内容的手段。点赞适合标记「此刻值得认可」的解读，收藏更偏向长期留存。评论展开后可以看到其他读者的简要反馈，帮助你判断某篇专题是否值得深入。理伦片午午伦夜理片电在线把这些按钮放在文章底部，避免打断阅读，又在需要时随手可达。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="143">赞 143</button>
+              <button class="act fav-btn">收藏</button>
+              <button class="act copy-btn" data-link="#articles">复制链接</button>
+              <button class="act comment-btn">展开评论</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);color:var(--ink-soft);font-size:.9rem;">
+              <p style="margin:0 0 .4rem;">读者点评：按钮位置合理，不会挡住正文。</p>
+              <p style="margin:0;">读者点评：收藏之后颜色变化很明显，不会误触。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1560109947-543149eceb16?auto=format&fit=crop&w=800&q=70" alt="户外大屏幕与人群，对应理伦片午午伦夜理片电在线的移动端适配说明">
+          <div class="inner">
+            <span class="tag">专题</span><span class="tag">移动端</span>
+            <h3>移动端适配：理伦片午午伦夜理片电在线的响应式实践</h3>
+            <p>从手机竖屏到桌面宽屏，理伦片午午伦夜理片电在线的排版会随屏幕宽度自动调整：窄屏下导航折叠为按钮，卡片改为单列排列；中等屏幕使用两列，宽屏则呈现三列网格。图片统一使用自适应宽度，确保任何设备上都不会出现横向滚动条。这种流式思路让内容在不同尺寸下都保持稳定的阅读节奏。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="71">赞 71</button>
+              <button class="act fav-btn">收藏</button>
+              <button class="act copy-btn" data-link="#articles">复制链接</button>
+              <button class="act comment-btn">展开评论</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);color:var(--ink-soft);font-size:.9rem;">
+              <p style="margin:0 0 .4rem;">读者点评：手机上打开排版很干净，没有挤成一团。</p>
+              <p style="margin:0;">读者点评：菜单收起后点开很顺畅。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <h2 class="sec-title">使用指南：四步上手</h2>
+      <p class="sec-sub">初次接触理伦片午午伦夜理片电在线时，按以下四步操作，可以在一分钟内熟悉页面结构，并快速定位到感兴趣的内容。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>浏览导航</h3>
+          <p>通过顶部导航的页内锚点，直接跳转到平台概览、栏目导航或常见问题，减少重复滚动。</p>
+        </div>
+        <div class="step">
+          <h3>搜索与筛选</h3>
+          <p>在栏目区输入关键词，或点击专题、指南、夜间、精选标签，页面会即时过滤出匹配卡片。</p>
+        </div>
+        <div class="step">
+          <h3>阅读与互动</h3>
+          <p>打开解读内容后，可点赞、收藏、复制链接或展开评论，所有状态变化都会即时呈现。</p>
+        </div>
+        <div class="step">
+          <h3>回访与收藏</h3>
+          <p>收藏过的内容会显示高亮状态，再次访问时可快速辨认，便于建立稳定的浏览习惯。</p>
+        </div>
+      </div>
+      <div class="notice" style="margin-top:1.6rem;">
+        <strong>温馨提示：</strong>本页为理伦片午午伦夜理片电在线的品牌展示与内容导航页面，所有栏目、专题与互动数据均为页面演示内容，用于说明浏览方式与界面反馈。请合理安排浏览时间，注意用眼休息。
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="sec-title">常见问题</h2>
+      <p class="sec-sub">汇总了访问理伦片午午伦夜理片电在线页面时最常被问到的几个问题，点击问题即可展开查看说明。</p>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">理伦片午午伦夜理片电在线页面适合在手机浏览吗？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>适合。页面采用移动端优先的响应式设计，窄屏下导航会自动折叠，卡片与文章列表改为单列排布，图片按容器宽度自适应，不会出现横向滚动或文字挤压。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么我搜索栏目时没有出现结果？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>搜索会同时匹配栏目标题、标签与简介中的文字。如果输入的关键词与这些内容都不匹配，页面会给出空结果提示。此时可以清空搜索框，或改用「专题」「指南」「夜间」「精选」等标签按钮进行筛选。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">点赞和收藏之后会自动保存吗？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>点赞与收藏状态会在当前页面内以高亮样式即时反馈，方便你确认操作是否生效。刷新页面后状态会重置，本页互动数据属于前端演示，不涉及账号体系。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">夜间浏览时如何让眼睛更舒服？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>建议把屏幕亮度调到略高于环境光的水平，避免在完全黑暗中使用高亮度屏幕；同时保持每行文字有足够的注视距离。页面本身以深蓝与浅灰配色为主，具备较好的夜间辨识度。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何把页面中的某篇解读分享给朋友？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>在文章底部点击「复制链接」按钮，按钮会在复制成功后给出提示；随后把链接粘贴到聊天工具中发送即可。若浏览器不支持自动复制，可长按文章标题栏地址手动复制。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2 class="sec-title">关于理伦片午午伦夜理片电在线的品牌定位</h2>
+      <p class="sec-sub">理伦片午午伦夜理片电在线希望把「容易找到、容易读懂、容易互动」三件事同时做好。</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="设计师在纸上绘制页面草图，对应理伦片午午伦夜理片电在线的视觉设计理念">
+          <div class="card-body">
+            <h3>视觉理念</h3>
+            <p>以深蓝为主色、暖橙为强调色，用克制的中性色作为底衬。理伦片午午伦夜理片电在线的视觉层次依赖字号、间距与色彩对比来建立，而不是堆砌装饰元素，保证长时间浏览时的清爽感。卡片阴影与悬停位移经过收窄处理，只提供轻微的反馈，不抢走阅读注意力。</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="代码与屏幕，对应理伦片午午伦夜理片电在线的性能与可访问性设计">
+          <div class="card-body">
+            <h3>性能与可访问性</h3>
+            <p>页面在结构上使用语义化标签，标题层级清晰，图片均设置具体描述，键盘操作时关键控件具备可见焦点样式。理伦片午午伦夜理片电在线在资源加载上采取按需呈现的思路，首屏聚焦标题与导航，其余内容依次展开，让页面在不同网络条件下都能较快可用。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>理伦片午午伦夜理片电在线</h4>
+        <p style="font-size:.9rem;color:#a9c6d4;margin:0;">以内容导航与使用指南为核心的品牌页面，帮助访客高效浏览理伦片午午伦夜理片电在线的各主题栏目与专题解读。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#columns">栏目导航</a></li>
+          <li><a href="#articles">专题解读</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用与反馈</h4>
+        <ul>
+          <li><a href="#guide">四步使用指南</a></li>
+          <li><a href="#about">品牌定位说明</a></li>
+          <li><a href="#" id="reportLink">反馈问题</a></li>
+          <li><a href="#" id="copyFooter">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 理伦片午午伦夜理片电在线 · 品牌展示与内容导航页面</span>
+      <span>浏览需理性 · 注意用眼休息</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"理伦片午午伦夜理片电在线",
+  "url":"https://example.com/",
+  "description":"理伦片午午伦夜理片电在线，围绕该主题的在线观影与内容导航平台，提供栏目筛选、专题解读与使用指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle&&mainNav){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'收起':'菜单';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        if(window.innerWidth<=768){mainNav.classList.remove('open');navToggle.textContent='菜单';navToggle.setAttribute('aria-expanded','false');}
+      });
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var searchInput=document.getElementById('searchInput');
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#columnGrid .card'));
+  var activeTag='全部';
+  var emptyTip=null;
+
+  function applyFilter(){
+    var kw=(searchInput?searchInput.value:'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tag')||'').toLowerCase();
+      var text=(card.textContent||'').toLowerCase();
+      var tagOk=(activeTag==='全部')||tags.indexOf(activeTag.toLowerCase())>-1;
+      var kwOk=(!kw)||text.indexOf(kw)>-1||tags.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var grid=document.getElementById('columnGrid');
+    if(!emptyTip){
+      emptyTip=document.createElement('div');
+      emptyTip.className='empty-tip';
+      emptyTip.textContent='没有找到匹配的栏目，试试更换关键词或点击「全部」查看所有栏目。';
+    }
+    if(visible===0){
+      if(!grid.contains(emptyTip))grid.appendChild(emptyTip);
+    }else if(grid.contains(emptyTip)){
+      grid.removeChild(emptyTip);
+    }
+  }
+
+  if(searchInput){searchInput.addEventListener('input',applyFilter);}
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeTag=btn.getAttribute('data-tag')||'全部';
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.textContent=(liked?'赞 '+(base+1):'赞 '+base);
+      if(liked)showToast('已点赞，感谢你的认可');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('faved');
+      btn.textContent=faved?'已收藏':'收藏';
+      showToast(faved?'已加入收藏，状态将高亮显示':'已取消收藏');
+    });
+  });
+
+  function copyText(text){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){fallbackCopy(text);});
+    }else{fallbackCopy(text);}
+  }
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+    catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var hash=btn.getAttribute('data-link')||'';
+      copyText(location.origin+location.pathname+hash);
+    });
+  });
+
+  document.querySelectorAll('.comment-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var box=btn.closest('.inner').querySelector('.comment-box');
+      if(!box)return;
+      var hidden=box.hasAttribute('hidden');
+      if(hidden){box.removeAttribute('hidden');btn.textContent='收起评论';}
+      else{box.setAttribute('hidden','');btn.textContent='展开评论';}
+    });
+  });
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var reportLink=document.getElementById('reportLink');
+  if(reportLink){
+    reportLink.addEventListener('click',function(e){
+      e.preventDefault();
+      showToast('反馈已收到，我们会在后续更新中参考你的意见');
+    });
+  }
+  var copyFooter=document.getElementById('copyFooter');
+  if(copyFooter){
+    copyFooter.addEventListener('click',function(e){
+      e.preventDefault();
+      copyText(location.origin+location.pathname);
+    });
+  }
+})();
+</script>
+</body>
+</html>
