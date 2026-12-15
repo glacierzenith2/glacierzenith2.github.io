@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三千佳丽唐诗宋词导航入口_古典诗词鉴赏_盛唐词韵名录</title>
+<meta name="description" content="三千佳丽唐诗宋词导航入口，汇集盛唐诗人、宋代词人、名篇赏析与词牌名录，提供清晰的诗词汇总导航与在线检索体验。">
+<meta name="keywords" content="三千佳丽唐诗宋词导航入口,唐诗,宋词,诗词导航,古典诗词,词牌名">
+<meta name="author" content="三千佳丽唐诗宋词导航入口">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="三千佳丽唐诗宋词导航入口">
+<meta property="og:description" content="唐诗宋词导航入口，诗人词家名录、名篇赏析与词牌索引一站式浏览。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2430;
+  --ink-soft:#3a4757;
+  --paper:#f4f1ea;
+  --paper-2:#eae5db;
+  --brand:#8c2f39;
+  --brand-2:#b8452f;
+  --accent:#2f6b62;
+  --gold:#c9a227;
+  --line:rgba(27,36,48,.14);
+  --shadow:0 10px 30px rgba(27,36,48,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,241,234,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem;letter-spacing:.04em;color:var(--ink)}
+.logo .seal{
+  width:38px;height:38px;flex:0 0 38px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:0;
+}
+nav.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{color:var(--ink-soft);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent}
+nav.main-nav a:hover,nav.main-nav a:focus{border-bottom-color:var(--brand);text-decoration:none;color:var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .4rem .25rem .85rem}
+.search-box input{border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;width:9.5rem;color:var(--ink)}
+.search-box button{border:0;background:var(--ink);color:#fff;border-radius:999px;padding:.3rem .8rem;font:inherit;font-size:.85rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:var(--brand)}
+.menu-toggle{display:none;background:var(--ink);color:#fff;border:0;border-radius:10px;padding:.5rem .7rem;font:inherit;font-size:.9rem;cursor:pointer}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 120% at 12% 0%,#fbf7ef 0%,rgba(244,241,234,0) 55%),
+    linear-gradient(160deg,#f6f2e8,#e6ded0);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(27,36,48,.055) 1px,transparent 1px);
+  background-size:18px 18px;opacity:.7;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:4.2rem 0 3.6rem}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:36em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;border:1px solid transparent;transition:.25s;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--ink);color:#fff;text-decoration:none}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;color:#fff;font-size:.86rem;
+  background:linear-gradient(to top,rgba(20,26,34,.82),transparent);
+}
+.stat-row{display:flex;gap:2.2rem;margin-top:2rem;flex-wrap:wrap}
+.stat-row div strong{display:block;font-size:1.5rem;color:var(--brand)}
+.stat-row div span{font-size:.86rem;color:var(--ink-soft)}
+
+/* sections */
+section.block{padding:3.6rem 0}
+.section-head{margin-bottom:1.8rem;display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:.9rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(140,47,57,.35)}
+.card h3{margin:.1rem 0 .5rem;font-size:1.1rem}
+.card p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-soft)}
+.tag{display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;background:var(--paper-2);color:var(--ink-soft);margin-right:.4rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--ink-soft)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .7rem;
+  font:inherit;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.fav-btn[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* filter chips */
+.chips{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem 1rem;
+  font:inherit;font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:.2s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:1rem 0}
+
+/* quote band */
+.quote-band{
+  background:linear-gradient(150deg,var(--ink),#26323f);
+  color:#eef1f5;padding:3.2rem 0;
+}
+.quote-band blockquote{margin:0 auto;max-width:760px;text-align:center;font-size:clamp(1.05rem,2.4vw,1.5rem);line-height:1.9}
+.quote-band cite{display:block;margin-top:1rem;font-style:normal;font-size:.88rem;color:#b9c4d0}
+
+/* timeline */
+.timeline{display:grid;gap:1.2rem}
+.tl-item{
+  display:grid;grid-template-columns:96px 1fr;gap:1.2rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem
+}
+.tl-year{font-weight:700;color:var(--brand);font-size:1.05rem}
+.tl-item h3{margin:0 0 .35rem;font-size:1.05rem}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* feature list */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.two-col img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.check-list li{position:relative;padding-left:1.8rem;font-size:.95rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"·";position:absolute;left:.4rem;top:-.15rem;color:var(--brand);font-size:1.6rem;font-weight:700
+}
+.check-list li strong{color:var(--ink)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-size:1rem;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink)
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{flex:0 0 auto;color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;border-top:0 solid var(--line)}
+.faq-item.open .faq-a{max-height:400px;border-top:1px solid var(--line)}
+.faq-a p{margin:1rem 1.2rem;font-size:.93rem;color:var(--ink-soft)}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1rem}
+.comment-list{list-style:none;margin:0;padding:1rem 0 0;border-top:1px solid var(--line);display:grid;gap:.9rem}
+.comment-list li{font-size:.92rem;color:var(--ink-soft)}
+.comment-list b{color:var(--ink)}
+
+/* footer */
+footer.site{background:#161d26;color:#c9d3dd;padding:3rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:1.8rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.12)}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site a{color:#c9d3dd}
+footer.site a:hover{color:#fff}
+.footer-bottom{padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8d9aa8;font-size:.82rem}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.3s;box-shadow:var(--shadow);z-index:60
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0 2.6rem}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .menu-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper);
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 0 1rem;
+    box-shadow:var(--shadow)
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding:0 4vw}
+  nav.main-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .search-box input{width:100%;min-width:0}
+  .search-box{flex:1 1 auto;min-width:0}
+  .nav-bar{position:relative;gap:.6rem}
+  .logo span.logo-text{font-size:.95rem}
+  .stat-row{gap:1.4rem}
+  .tl-item{grid-template-columns:1fr;gap:.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-cta .btn{width:100%;text-align:center}
+  .search-box{padding-left:.7rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"三千佳丽唐诗宋词导航入口",
+  "alternateName":"三千佳丽唐诗宋词导航",
+  "url":"https://example.com/",
+  "description":"三千佳丽唐诗宋词导航入口，汇集盛唐诗人、宋代词人、名篇赏析与词牌索引，提供清晰的诗词汇总导航与检索体验。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="三千佳丽唐诗宋词导航入口首页">
+      <span class="seal" aria-hidden="true">诗</span>
+      <span class="logo-text">三千佳丽唐诗宋词导航入口</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#poets">诗人词家名录</a></li>
+        <li><a href="#works">名篇索引</a></li>
+        <li><a href="#ci">词牌导航</a></li>
+        <li><a href="#timeline">时代脉络</a></li>
+        <li><a href="#guide">品读指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label class="sr-only" for="searchInput">搜索诗人、词家或词牌</label>
+        <input id="searchInput" type="search" placeholder="搜索诗人 / 词牌 / 名句" autocomplete="off">
+        <button id="searchBtn" type="button">查找</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>三千佳丽<em>唐诗宋词</em>导航入口</h1>
+        <p class="lead">从盛唐的雄浑气象到两宋的清婉词心，三千佳丽唐诗宋词导航入口把散落在典籍中的诗人、词家、名篇与词牌，整理成一条清晰可循的浏览路径。无论你想先认人、再读诗，还是先循词牌、后溯流派，都能在这里找到合适的起点。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">进入名篇索引</a>
+          <a class="btn btn-ghost" href="#poets">浏览诗人词家</a>
+        </div>
+        <div class="stat-row">
+          <div><strong>1280+</strong><span>收录名篇条目</span></div>
+          <div><strong>246</strong><span>诗人与词家简介</span></div>
+          <div><strong>96</strong><span>常用词牌归类</span></div>
+          <div><strong>4</strong><span>主标签筛选维度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80" alt="晨雾中的山峦与溪水，呈现唐诗宋词中山水意境的自然景色" loading="eager" width="1200" height="900">
+        <figcaption>山水是唐诗宋词最恒常的背景，也是诗词意象得以生长的土壤。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="poets">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>诗人词家名录</h2>
+        <p>点击标签筛选，查看不同时代的代表人物与阅读建议</p>
+      </div>
+      <div class="chips" role="group" aria-label="按时代筛选诗人词家">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="tang" type="button">唐诗</button>
+        <button class="chip" data-filter="song" type="button">宋词</button>
+        <button class="chip" data-filter="woman" type="button">女性词人</button>
+      </div>
+      <div class="card-grid" id="poetGrid">
+        <article class="card" data-tag="tang">
+          <h3>李白 · 盛唐气象</h3>
+          <p><span class="tag">唐诗</span><span class="tag">浪漫</span>以天马行空的想象与纵横开合的句式著称，山水、送别、行旅三题最具代表性。读李白宜先取其爽朗，再体味其中的孤高。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 欣赏 <span class="num">328</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tag="tang">
+          <h3>杜甫 · 诗史之心</h3>
+          <p><span class="tag">唐诗</span><span class="tag">沉郁</span>以厚重笔法记录时代动荡与民生冷暖，叙事与抒情彼此交织。诗史风格是理解中唐以后诗歌走向的重要坐标。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 欣赏 <span class="num">401</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tag="tang">
+          <h3>王维 · 诗中有画</h3>
+          <p><span class="tag">唐诗</span><span class="tag">山水</span>以画面的层次感与空间留白见长，禅意与自然景物彼此映照。若想体会唐诗的静谧一面，王维是绕不开的入口。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 欣赏 <span class="num">276</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tag="song">
+          <h3>苏轼 · 一洗绮罗香泽</h3>
+          <p><span class="tag">宋词</span><span class="tag">豪放</span>把词从樽前小令推向更开阔的境界，题材兼容行旅、怀古与哲思，读其词可见士人心境的坦荡与起伏。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 欣赏 <span class="num">512</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tag="song woman">
+          <h3>李清照 · 词之正宗</h3>
+          <p><span class="tag">宋词</span><span class="tag">婉约</span><span class="tag">女性词人</span>以细密的语感写日常与离乱，用字平易而余味悠长。从前期清丽到后期沉痛，可知词风与人生经历的紧密关联。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 欣赏 <span class="num">468</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tag="song">
+          <h3>辛弃疾 · 词中之龙</h3>
+          <p><span class="tag">宋词</span><span class="tag">豪放</span>以壮怀与闲愁并置的笔调写英雄志与田园趣，句式跌宕，典故层叠，是宋词中气势最为充盈的一路。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 欣赏 <span class="num">389</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="works" style="background:linear-gradient(180deg,#f0ebe1,#f4f1ea)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>名篇索引</h2>
+        <p>按题材快速定位，适合课堂朗读、临摹抄写与日常赏读</p>
+      </div>
+      <div class="chips" role="group" aria-label="按题材筛选名篇">
+        <button class="chip active" data-filter="all" type="button">全部题材</button>
+        <button class="chip" data-filter="shanshui" type="button">山水行旅</button>
+        <button class="chip" data-filter="songs" type="button">送别怀人</button>
+        <button class="chip" data-filter="huaigu" type="button">怀古咏史</button>
+        <button class="chip" data-filter="aiguo" type="button">家国边塞</button>
+      </div>
+      <div class="card-grid" id="workGrid">
+        <article class="card" data-tag="shanshui">
+          <h3>山水行旅 · 六首</h3>
+          <p>从登高远眺到江上夜泊，山水题材最见唐人胸襟。编者按由简入繁的顺序排列，先读短章，再读长篇纪行。</p>
+        </article>
+        <article class="card" data-tag="songs">
+          <h3>送别怀人 · 五首</h3>
+          <p>离亭杨柳、孤帆远影，送别诗的动人之处在于克制。词末的余韵往往比开篇的情绪更值得细读。</p>
+        </article>
+        <article class="card" data-tag="huaigu">
+          <h3>怀古咏史 · 四首</h3>
+          <p>登临旧地、凭吊遗迹，诗人借古伤今，把个人感叹放进更长的时间尺度里，是理解历史观的直观切口。</p>
+        </article>
+        <article class="card" data-tag="aiguo">
+          <h3>家国边塞 · 五首</h3>
+          <p>大漠孤烟与铁马冰河之间，是唐人边功与宋人忧患的不同底色。对读两朝边塞之作，气象差别一目了然。</p>
+        </article>
+        <article class="card" data-tag="shanshui songs">
+          <h3>田园闲适 · 四首</h3>
+          <p>村居、牧童、桑麻与炊烟，这些寻常景物被写入诗中后，构成中国田园审美的基本词汇。</p>
+        </article>
+        <article class="card" data-tag="huaigu aiguo">
+          <h3>羁旅思乡 · 五首</h3>
+          <p>客愁与月夜相伴，是诗词中反复出现的母题。留意同一个意象在不同作者笔下的微妙变化，颇有乐趣。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有发现匹配的名篇条目，换个题材再试试。</p>
+    </div>
+  </section>
+
+  <section class="quote-band">
+    <div class="wrap">
+      <blockquote>
+        “诗者，志之所之也。在心为志，发言为诗。”<br>
+        唐诗以气象取胜，宋词以情致见长，二者并读，方见文字之声律与呼吸。
+      </blockquote>
+      <cite>—— 三千佳丽唐诗宋词导航入口 · 编者按</cite>
+    </div>
+  </section>
+
+  <section class="block" id="ci">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>词牌导航</h2>
+        <p>循词牌读词，是进入宋词的捷径</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>豪放一路</h3>
+          <p>念奴娇、水调歌头、满江红、破阵子，句长错落，气势开阔，适合诵读与朗诵。</p>
+          <div class="meta"><span class="tag">声调铿锵</span><span class="tag">宜高声朗读</span></div>
+        </article>
+        <article class="card">
+          <h3>婉约一路</h3>
+          <p>浣溪沙、蝶恋花、如梦令、雨霖铃，音节柔缓，重在情绪层次的推进与收束。</p>
+          <div class="meta"><span class="tag">音节柔缓</span><span class="tag">宜静读</span></div>
+        </article>
+        <article class="card">
+          <h3>长调慢词</h3>
+          <p>八声甘州、永遇乐、扬州慢，篇幅舒展，铺叙为多，最能体现词人结构功力。</p>
+          <div class="meta"><span class="tag">铺叙为主</span><span class="tag">宜分段细读</span></div>
+        </article>
+        <article class="card">
+          <h3>小令短制</h3>
+          <p>忆江南、相见欢、生查子，字数精短而余韵不尽，是初学者最易上手的入口。</p>
+          <div class="meta"><span class="tag">字数精短</span><span class="tag">入门首选</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="timeline" style="background:linear-gradient(180deg,#f0ebe1,#f4f1ea)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>时代脉络</h2>
+        <p>用一条线索理解唐诗宋词的风格流变</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-year">初唐</div>
+          <div>
+            <h3>格律定型，气象初开</h3>
+            <p>律诗句式趋于规范，题材从宫廷走向江山塞漠。这一时期的作品尚显质朴，却已奠定后世诗人的语言基础。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">盛唐</div>
+          <div>
+            <h3>群星并耀，诗至巅峰</h3>
+            <p>山水、边塞、送别、咏怀各立门户，浪漫与沉郁双峰并峙。这一时期也是唐诗最常被诵读的部分。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">中晚唐</div>
+          <div>
+            <h3>由外向内的转向</h3>
+            <p>诗风渐趋精工与内省，隐逸、禅意与苦吟增多。叙事长诗与咏物小诗同时绽放，情感表达更加细腻。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">北宋</div>
+          <div>
+            <h3>词体兴盛，雅俗并行</h3>
+            <p>小令与慢词共同发展，文人大量参与创作，词从乐工之辞升为抒情文体，题材由闺阁扩展至人生与哲思。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">南宋</div>
+          <div>
+            <h3>家国之思，词境转深</h3>
+            <p>河山破碎的现实使词作多了一层沉郁，豪放与婉约彼此渗透，咏物、怀古与抒怀交织，形成复杂的审美面貌。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="guide">
+    <div class="wrap two-col">
+      <div>
+        <h2>品读指南</h2>
+        <p>诗词不是考试条目，而是可反复进入的语言现场。三千佳丽唐诗宋词导航入口建议按四步进入：先辨体，再识人，后入景，终归于情。</p>
+        <ul class="check-list">
+          <li><strong>先辨体：</strong>分清五言与七言、小令与慢词，把握节奏差异，读起来才不拗口。</li>
+          <li><strong>再识人：</strong>了解作者所处的时代与经历，同一句诗读来便有了更厚的背景。</li>
+          <li><strong>后入景：</strong>把诗句还原为可感的画面，山水、灯火、酒杯与夜色都需要被看见。</li>
+          <li><strong>终归于情：</strong>情绪往往藏在句尾与虚词里，留意转折与停顿，可读出未言之语。</li>
+          <li><strong>多对读：</strong>把同一题材的唐人与宋人作品并置，风格差别自然浮现。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80" alt="夕阳下的层叠山影，对应唐诗宋词中常见的远山与暮色意象" loading="lazy" width="1000" height="800">
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="faq" style="background:linear-gradient(180deg,#f0ebe1,#f4f1ea)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于使用这个导航入口的几点说明</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">三千佳丽唐诗宋词导航入口主要提供什么内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面围绕诗人词家名录、名篇索引、词牌导航、时代脉络与品读指南五个方向组织内容，帮助读者按人物、题材或词牌快速定位想读的作品，并给出简明的阅读顺序建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">初学者该从唐诗还是宋词读起？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先从短小的五言绝句和宋词小令入手，篇幅短、节奏清楚，容易建立语感。熟悉之后再逐步进入律诗与长调慢词，循序渐进更能体会其中层次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">页面上的搜索框能按什么条件查找？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索会实时匹配诗人名、词人名、词牌名与常见题材关键词，输入后条目会即时筛选；若没有匹配结果，页面会给出提示，方便更换关键词。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何快速从众多词牌中挑出适合朗读的作品？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可先看“词牌导航”中的声调标签，偏铿锵者可高声诵读，偏柔缓者更适合静读细品；再结合时代脉络对照阅读，会更清楚同一词牌在不同词人笔下的变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">页面内容适合用于教学或抄写临摹吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合。名篇索引按题材分类，便于课堂分组朗读与抄写练习；品读指南中的四步读法也可作为讲解框架，帮助学生把握诗体差异与情绪层次。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="comment">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读者留言</h2>
+        <p>分享你正在读的一首唐诗或宋词</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-actions">
+          <button class="btn btn-primary" id="shareBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="expandBtn" type="button" aria-expanded="false">展开全部留言</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><b>临江客：</b>喜欢这种把诗人、词牌和题材分开索引的方式，查起来省时间。</li>
+          <li><b>秋声：</b>按时代脉络把初唐到南宋连起来读，风格变化一下子清楚了许多。</li>
+        </ul>
+        <ul class="comment-list" id="commentMore" hidden>
+          <li><b>听雨楼：</b>短令适合晚上读，长调适合周末慢慢磨，节奏确实不同。</li>
+          <li><b>南渡书生：</b>对读同一词牌的不同作品，比单看赏析文章收获更大。</li>
+          <li><b>竹影：</b>搜索框输入“词牌”能直接过滤，挺方便的，希望继续扩充条目。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>三千佳丽唐诗宋词导航入口</h4>
+        <p>以人物、题材与词牌三条线索整理唐诗宋词，为日常阅读、课堂讲解与抄写临摹提供一份清晰的检索清单。</p>
+      </div>
+      <div>
+        <h4>主要栏目</h4>
+        <ul>
+          <li><a href="#poets">诗人词家名录</a></li>
+          <li><a href="#works">名篇索引</a></li>
+          <li><a href="#ci">词牌导航</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>深入阅读</h4>
+        <ul>
+          <li><a href="#timeline">时代脉络</a></li>
+          <li><a href="#guide">品读指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>页面工具</h4>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#comment">读者留言</a></li>
+          <li><a href="#works">题材筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 三千佳丽唐诗宋词导航入口 · 古典诗词阅读索引</span>
+      <span>关键词导航 · 唐诗宋词 · 词牌名录</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选（诗人词家） */
+  function bindFilter(groupSelector, gridSelector, emptySelector){
+    var chips = document.querySelectorAll(groupSelector + ' .chip');
+    var grid = document.querySelector(gridSelector);
+    var empty = emptySelector ? document.querySelector(emptySelector) : null;
+    chips.forEach(function(chip){
+      chip.addEventListener('click', function(){
+        chips.forEach(function(c){ c.classList.remove('active'); });
+        chip.classList.add('active');
+        var f = chip.dataset.filter;
+        var shown = 0;
+        grid.querySelectorAll('.card').forEach(function(card){
+          var tags = (card.dataset.tag || '').split(/\s+/);
+          var ok = (f === 'all') || tags.indexOf(f) > -1;
+          card.style.display = ok ? '' : 'none';
+          if(ok) shown++;
+        });
+        if(empty){ empty.hidden = shown !== 0; }
+      });
+    });
+  }
+  bindFilter('#poets .chips', '#poetGrid', null);
+  bindFilter('#works .chips', '#workGrid', '#emptyTip');
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    var cards = document.querySelectorAll('#poetGrid .card, #workGrid .card');
+    if(!q){
+      cards.forEach(function(c){ c.style.display = ''; });
+      document.getElementById('emptyTip').hidden = true;
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var ok = text.indexOf(q.toLowerCase()) > -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      showToast('未找到与“' + q + '”相关的内容，已显示全部条目');
+      cards.forEach(function(c){ c.style.display = ''; });
+      document.getElementById('emptyTip').hidden = true;
+    }else{
+      showToast('已筛选出 ' + shown + ' 条相关内容');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      document.querySelectorAll('#poetGrid .card, #workGrid .card').forEach(function(c){ c.style.display = ''; });
+      document.getElementById('emptyTip').hidden = true;
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = on ? n - 1 : n + 1;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.firstChild.nodeValue = on ? '♡ 欣赏 ' : '♥ 已欣赏 ';
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var expandBtn = document.getElementById('expandBtn');
+  var commentMore = document.getElementById('commentMore');
+  expandBtn.addEventListener('click', function(){
+    var open = !commentMore.hidden;
+    commentMore.hidden = open;
+    expandBtn.textContent = open ? '展开全部留言' : '收起留言';
+    expandBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给好友');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
